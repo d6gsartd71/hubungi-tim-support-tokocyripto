@@ -1,0 +1,121 @@
+<html lang="id">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Pusat Bantuan Tokocyripto
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <style>
+   /* Custom shadow to match the subtle card shadow */
+    .card-shadow {
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.05);
+    }
+    /* Animation for button movement */
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-6px);
+      }
+    }
+    .btn-animate {
+      animation: float 3s ease-in-out infinite;
+      transition: transform 0.3s ease;
+    }
+    .btn-animate:active {
+      transform: translateY(2px);
+      animation-play-state: paused;
+    }
+  </style>
+ </head>
+ <body class="bg-white font-sans text-black">
+  <div class="max-w-md mx-auto p-4">
+   <!-- Header with back arrow and title -->
+   <header class="flex items-center space-x-3 mb-6">
+    <button aria-label="Kembali" class="focus:outline-none" onclick="history.back()">
+     <i class="fas fa-arrow-left text-2xl">
+     </i>
+    </button>
+    <h1 class="font-extrabold text-lg leading-6">
+     Pusat Bantuan Tokocyripto
+    </h1>
+   </header>
+   <!-- Illustration -->
+   <div class="mb-6">
+    <img alt="Ilustrasi wanita dengan headset, ikon telepon dan chat, serta pot tanaman ungu di latar belakang ungu muda" class="w-full max-w-[400px] mx-auto" height="200" src="https://www.tokocrypto.com/static/cloud-web-ui/cloud-toko/static/images/home/website-image-motion.gif" width="400"/>
+   </div>
+   <!-- Main heading -->
+   <h2 class="font-extrabold text-center text-lg mb-4">
+    Aplikasi
+Aplikasi trading favorit Indonesia
+Pelopor Ekosistem Kripto
+   </h2>
+   <!-- Panduan Aplikasi card -->
+   <button onclick="window.location.href='panduan-aplikasi.html'" class="btn-animate w-full flex items-center justify-between bg-white rounded-xl p-4 mb-4 card-shadow focus:outline-none focus:ring-2 focus:ring-purple-400" type="button">
+    <div class="flex items-center space-x-3">
+     <div class="text-purple-500 text-xl">
+      <i class="far fa-file-alt">
+      </i>
+     </div>
+     <span class="font-semibold text-base">
+      Panduan Aplikasi
+     </span>
+    </div>
+    <i class="fas fa-chevron-right text-gray-600">
+    </i>
+   </button>
+   <!-- Text below -->
+   <p class="mb-4 text-sm">
+    Tidak menemukan jawaban? Yuk hubungi Indodax Care!
+   </p>
+   <!-- Contact cards -->
+   <button onclick="window.location.href='tel:62817303538'" class="btn-animate w-full flex items-center justify-between bg-white rounded-xl p-4 mb-4 card-shadow focus:outline-none focus:ring-2 focus:ring-blue-300" type="button">
+    <div class="flex items-center space-x-3">
+     <div class="text-blue-600 text-xl">
+      <i class="fas fa-phone">
+      </i>
+     </div>
+     <span class="font-semibold text-base">
+      Telepon Tokocyripto: 0817-303-538
+     </span>
+    </div>
+    <i class="fas fa-chevron-right text-gray-600">
+    </i>
+   </button>
+   <button onclick="window.location.href='https://wa.me/62817303538'" class="btn-animate w-full flex items-center justify-between bg-white rounded-xl p-4 mb-4 card-shadow focus:outline-none focus:ring-2 focus:ring-green-300" type="button">
+    <div class="flex items-center space-x-3">
+     <div class="text-green-500 text-xl">
+      <i class="fab fa-whatsapp">
+      </i>
+     </div>
+     <span class="font-semibold text-base">
+      Whatsapp Tokocyripto: 0817-303-538
+     </span>
+    </div>
+    <i class="fas fa-chevron-right text-gray-600">
+    </i>
+   </button>
+   <button onclick="window.location.href='mailto:support@indodax.com'" class="btn-animate w-full flex items-center justify-between bg-white rounded-xl p-4 mb-6 card-shadow focus:outline-none focus:ring-2 focus:ring-blue-300" type="button">
+    <div class="flex items-center space-x-3">
+     <div class="text-blue-400 text-xl">
+      <i class="far fa-envelope">
+      </i>
+     </div>
+     <span class="font-semibold text-base">
+      Email Tokocyripto Care
+     </span>
+    </div>
+    <i class="fas fa-chevron-right text-gray-600">
+    </i>
+   </button>
+   <!-- Footer text -->
+   <p class="text-center text-sm">
+    Ikuti sosial media kami untuk info terbaru!
+   </p>
+  </div>
+ </body>
+</html>
